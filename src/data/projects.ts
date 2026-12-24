@@ -1,4 +1,5 @@
 import mpos from "../assets/projects/mpos-portfolio.png";
+import uverse from "../assets/projects/uverse.png";
 import holy from "../assets/projects/holy-summer.png";
 import simon from "../assets/projects/simon-game.png";
 import climaup from "../assets/projects/climaup.png";
@@ -28,15 +29,14 @@ export const projects: Project[] = [
     tags: ["pinned", "private"],
   },
   {
-    id: "holy-summer",
-    titleKey: "projects.items.holySummer.title",
-    image: holy,
-    highlightKey: "projects.items.holySummer.highlight",
-    descriptionKey: "projects.items.holySummer.description",
-    techs: ["HTML", "CSS", "Bootstrap", "JavaScript"],
-    live: "https://mpaullos.github.io/holy-summer/",
-    repo: "https://github.com/mpaullos/holy-summer",
-    tags: ["pinned"],
+    id: "uverse",
+    titleKey: "projects.items.uverse.title",
+    image: uverse,
+    highlightKey: "projects.items.uverse.highlight",
+    descriptionKey: "projects.items.uverse.description",
+    techs: ["React", "TypeScript", "Vite", "Tailwind CSS", "Lucide React", "Motion", "Node.js", "Express", "dotenv", "esbuild"],
+    live: "https://uversevr.vercel.app/",
+    tags: ["pinned", "private"],
   },
   {
     id: "climaup",
@@ -59,5 +59,16 @@ export const projects: Project[] = [
     live: "https://simon-game-bice.vercel.app/",
     repo: "https://github.com/mpaullos/simon-game",
     tags: ["pinned"],
+  },
+  {
+    id: "holy-summer",
+    titleKey: "projects.items.holySummer.title",
+    image: holy,
+    highlightKey: "projects.items.holySummer.highlight",
+    descriptionKey: "projects.items.holySummer.description",
+    techs: ["HTML", "CSS", "Bootstrap", "JavaScript"],
+    live: "https://mpaullos.github.io/holy-summer/",
+    repo: "https://github.com/mpaullos/holy-summer",
+    tags: [],
   },
 ];
