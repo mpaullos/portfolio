@@ -36,6 +36,11 @@
         "highlight": "Desktop interativo",
        "description": "Portfólio interativo inspirado em sistemas operacionais, com interface de desktop, janelas e aplicações funcionais."
       },
+      "uverse": {
+        "title": "Uverse",
+        "highlight": "Experiência VR futurista",
+        "description": "Landing page responsiva para apresentar os óculos de realidade virtual, com visual futurista e animações ao scroll."
+      },
       "holySummer": {
         "title": "Holy Summer",
         "highlight": "Layout moderno e responsivo",

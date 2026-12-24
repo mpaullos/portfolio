@@ -35,6 +35,11 @@
         "highlight": "Interactive desktop", 
         "description": "Interactive portfolio inspired by operating systems, featuring a desktop interface, windows, and functional applications." 
       },
+      "uverse": {
+        "title": "Uverse",
+        "highlight": "Futuristic VR experience",
+        "description": "Responsive landing page presenting virtual reality glasses, with a futuristic visual style and scroll-driven animations."
+      },
       "holySummer": {
         "title": "Holy Summer",
         "highlight": "Modern and responsive layout",
